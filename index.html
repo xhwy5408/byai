@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xiangqi - Chinese Chess</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <div>
+        <h1>Xiangqi</h1>
+        <p class="subtitle">Traditional board, full rules, and a medium-strength AI.</p>
+      </div>
+      <button id="newGame" class="btn">New Game</button>
+    </header>
+
+    <div class="layout">
+      <div class="board-wrap">
+        <canvas id="board" width="540" height="600" aria-label="Xiangqi board"></canvas>
+      </div>
+
+      <aside class="panel">
+        <div class="status" id="status">Ready.</div>
+        <div class="legend">
+          <div><span class="red">Red</span>: Rook R, Horse H, Elephant E, Advisor A, General G, Cannon C, Pawn P</div>
+          <div><span class="black">Black</span>: same letters in black pieces</div>
+        </div>
+        <div class="tips">
+          Click a piece to see legal moves, then click a destination to move. Red goes first.
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
